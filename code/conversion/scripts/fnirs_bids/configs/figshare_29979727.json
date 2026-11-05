@@ -1,0 +1,8 @@
+{
+ "exclude_regex": "_(?:TLPBW|THPBW|TDTS|ZNORM)[^/]*\\.snirf$",
+ "subject_from": "stem",
+ "task": "motorimagery",
+ "subjects_expected": 12,
+ "subjects_evidence": "12 raw acquisitions (file stems <date>_00N); the processed copies (suffix _TLPBW/_THPBW...ZNORM...) are the same acquisitions; the mapping to the paper's subject numbers is not given in the release",
+ "not_converted_note": "The release also holds processed copies of every acquisition (filtered, z-normalised, 120 channels RAW/dOD/HbO/HbR; file suffix _..._ZNORM_BLZA10); only the raw acquisitions are converted. Each acquisition is labelled as its own subject because the release does not map acquisitions to participants."
+}
