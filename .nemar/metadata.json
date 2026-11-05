@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS during motor imagery of the left ankle (Khan et al. 2025)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of left ankle movements in healthy participants, using a NIRSport2 system at 760 and 850 nm. This copy is a BIDS-NIRS (SNIRF) conversion of the public figshare release, containing raw continuous-wave intensity recordings with event markers for motor imagery trials. The data support research on lower-limb motor imagery and brain-computer interfaces.",
+  "methods_description": "fNIRS signals were recorded with a NIRx NIRSport2 system at about 10.17 Hz with wavelengths of 760 and 850 nm during a motor imagery task of the left ankle. Raw SNIRF files were converted to BIDS-NIRS without filtering or resampling, with events exported per run.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Gilani, Hammad": {
       "orcid": "0000-0002-2036-9601"
@@ -12,46 +17,6 @@
     "Naseer, Noman": {},
     "Mirtaheri, Peyman": {}
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.6084/m9.figshare.29979727.v1",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.3389/frobt.2025.1695169",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm000646",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm000646",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "Left Ankle fNIRS MI Dataset",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "nirs"
-  ],
-  "resource_type_specific": "fNIRS Dataset",
-  "sizes": [
-    "13.45 MB (13 files)"
-  ],
-  "formats": [
-    ".json",
-    ".snirf",
-    ".tsv"
-  ],
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of left ankle movements in healthy participants, using a NIRx NIRSport2 system with 760 and 850 nm wavelengths. This copy is a BIDS-NIRS (SNIRF) conversion of the public figshare release, covering 12 raw acquisitions with motor imagery event markers. The data support research on brain-computer interfaces and lower-limb motor imagery decoding.",
-  "methods_description": "fNIRS signals were recorded with a NIRx NIRSport2 system at about 10.17 Hz using continuous-wave intensity at 760 and 850 nm during motor imagery tasks. Raw SNIRF files were converted to BIDS-NIRS without filtering, resampling, or rescaling; optode positions were kept as in the source files.",
   "keywords": [
     {
       "term": "fNIRS"
@@ -74,5 +39,57 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
-  "source_hash": "4aeca09abb7cdd628ac1378a599cfc69deb5d8231d1485ccfbd8f77d480d5053"
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.29979727.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3389/frobt.2025.1695169",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000646",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000646",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "sizes": [
+    "173 MB (178 files)"
+  ],
+  "formats": [
+    ".cmp",
+    ".csv",
+    ".hdr",
+    ".json",
+    ".mat",
+    ".md",
+    ".nirs",
+    ".pdf",
+    ".png",
+    ".prt",
+    ".py",
+    ".sh",
+    ".snirf",
+    ".tri",
+    ".tsv",
+    ".txt",
+    ".wl1",
+    ".wl2",
+    ".xlsx",
+    ".zip"
+  ],
+  "source_hash": "c547d143f8078cb7e186f7811a0f7fc3f6be974e089eb5168cb5284e394757a3"
 }
