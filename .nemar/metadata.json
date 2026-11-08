@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during motor imagery of the left ankle (Khan et al. 2025)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of left ankle movements in healthy participants, using a NIRSport2 system at 760 and 850 nm. This copy is a BIDS-NIRS (SNIRF) conversion of the public figshare release, containing raw continuous-wave intensity recordings with event markers for motor imagery trials. The data support research on lower-limb motor imagery and brain-computer interfaces.",
-  "methods_description": "fNIRS signals were recorded with a NIRx NIRSport2 system at about 10.17 Hz with wavelengths of 760 and 850 nm during a motor imagery task of the left ankle. Raw SNIRF files were converted to BIDS-NIRS without filtering or resampling, with events exported per run.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of left ankle movements (dorsiflexion and plantarflexion) in healthy adults. Data were collected with a NIRx NIRSport2 system (760/850 nm, 10.1725 Hz, 8 sources and 8 detectors, 20 channels) placed over the motor cortex. This copy is a BIDS-NIRS (SNIRF) conversion of the raw acquisitions from the public figshare release, which is part of a larger lower-limb knee and ankle motor imagery collection.",
+  "methods_description": "Participants performed motor imagery of left ankle movements while fNIRS was recorded with a NIRx NIRSport2 system at 10.1725 Hz using wavelengths of 760 and 850 nm. The montage had 8 sources and 8 detectors forming 20 channels, placed over the motor cortex according to the 10-20 system. Raw SNIRF files were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -91,5 +91,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "c547d143f8078cb7e186f7811a0f7fc3f6be974e089eb5168cb5284e394757a3"
+  "source_hash": "f7d2d299ac6419d421cfe45a50255fb4c1d97f3a20911b924020bd24c561de25"
 }
