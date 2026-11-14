@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS during motor imagery of the left ankle (Khan et al. 2025)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of left ankle movements (dorsiflexion and plantarflexion) in healthy adults. Data were collected with a NIRx NIRSport2 system (760/850 nm, 10.1725 Hz, 8 sources and 8 detectors, 20 channels) placed over the motor cortex. This copy is a BIDS-NIRS (SNIRF) conversion of the raw acquisitions from the public figshare release, which is part of a larger lower-limb knee and ankle motor imagery collection.",
-  "methods_description": "Participants performed motor imagery of left ankle movements while fNIRS was recorded with a NIRx NIRSport2 system at 10.1725 Hz using wavelengths of 760 and 850 nm. The montage had 8 sources and 8 detectors forming 20 channels, placed over the motor cortex according to the 10-20 system. Raw SNIRF files were converted to BIDS without filtering or resampling.",
+  "title": "fNIRS with motion during motor imagery of dorsiflexion and plantarflexion of the left ankle in adults (Khan et al. 2025)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of left-ankle dorsiflexion and plantarflexion in healthy adults. Signals were recorded with a NIRx NIRSport2 system (760/850 nm, 10.1725 Hz, 8 sources and 8 detectors, 20 channels) over the motor cortex. It is the left-ankle part of an open-access lower-limb fNIRS motor imagery collection and is provided in BIDS-NIRS (SNIRF) format.",
+  "methods_description": "fNIRS data were collected with a NIRx NIRSport2 system at 10.1725 Hz using 760 and 850 nm wavelengths. 8 sources and 8 detectors gave 20 channels, placed according to the 10-20 system over the motor cortex. Participants performed motor imagery of ankle dorsiflexion and plantarflexion. Raw continuous-wave intensity recordings were converted to SNIRF with events marking the task conditions.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,15 +28,18 @@
       "term": "ankle"
     },
     {
-      "term": "lower limb"
+      "term": "dorsiflexion"
+    },
+    {
+      "term": "plantarflexion"
+    },
+    {
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
     },
     {
       "term": "brain-computer interface"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -67,7 +70,7 @@
     "nirs"
   ],
   "sizes": [
-    "173 MB (178 files)"
+    "174 MB (179 files)"
   ],
   "formats": [
     ".cmp",
@@ -91,5 +94,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "f7d2d299ac6419d421cfe45a50255fb4c1d97f3a20911b924020bd24c561de25"
+  "source_hash": "699d7d664e53bbc8828d019372943fa1ad6dde773c9709f5a3aca34fc4f0fd57"
 }
