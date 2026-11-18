@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS with motion during motor imagery of dorsiflexion and plantarflexion of the left ankle in adults (Khan et al. 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of left ankle dorsiflexion and plantarflexion in healthy adults. Signals were recorded with a NIRx NIRSport2 system (760/850 nm, 10.1725 Hz, 8 sources and 8 detectors, 20 channels) over the motor cortex. This BIDS-NIRS copy (SNIRF format) holds 12 raw acquisitions from the Left Ankle portion of a larger lower-limb knee and ankle motor imagery release.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system at 10.1725 Hz using 760 and 850 nm wavelengths, with 8 sources and 8 detectors forming 20 channels placed over the motor cortex according to the 10-20 system. Participants performed motor imagery of left ankle dorsiflexion and plantarflexion. Ethical approval was granted by the Ethical Committee at Air University.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of left ankle dorsiflexion and plantarflexion in healthy adults. Signals were recorded with a NIRx NIRSport2 system (760/850 nm, 10.1725 Hz, 8 sources and 8 detectors, 20 channels) over the motor cortex. This BIDS-NIRS (SNIRF) copy includes 12 raw acquisitions from the public figshare release, with event markers for the motor imagery trials.",
+  "methods_description": "fNIRS data were recorded with a NIRx NIRSport2 system at 10.1725 Hz using 760 and 850 nm wavelengths. The montage had 8 sources and 8 detectors forming 20 channels, placed over the motor cortex according to the 10-20 system. Participants performed motor imagery of left ankle dorsiflexion and plantarflexion. Ethical approval was granted by the Ethical Committee at Air University.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -37,6 +37,11 @@
       "term": "Motor Cortex",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -91,5 +96,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "4ff7bba8b3392d226915ff68c01b57aaffc9352ff5a7e0aa45c1048d4dd0463d"
+  "source_hash": "70670c3090a201596eae9dafec8f2080d4264ae8ea1d3b79d135fb41244fa8f9"
 }
