@@ -1,3 +1,16 @@
+1.0.13 2026-11-29
+  - Spreadsheets converted to tab-separated text (one .tsv per sheet, cell values only) and the .xlsx originals removed, because the identifier screen treats office files as documents: sourcedata/figshare_29979727/2023-12-12_001_TLPBW0p3s_THPBW0p01s_ZNORM_BLZA10_GLM_Results.xlsx (9 sheets).
+  - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
+
+1.0.12 2026-11-29
+  - SNIRF metadata scrubbed in 32 BIDS recording(s): MeasurementDate set to 1 January of the recording year (32 tag(s) over tree and archives). Signal data unchanged.
+  - NIRx header/info files: Date set to 1 January of the recording year in 12 file(s) (time of day kept).
+  - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png); sourcedata/paper/ (1: 10.3389_frobt.2025.1695169.pdf).
+  - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged.
+  - The paper PDF copy was removed; the paper stays cited by DOI in ReferencesAndLinks.
+  - Home-directory paths replaced by '~' in sourcedata/figshare_29979727/2023-01-18_001_config.json, sourcedata/figshare_29979727/2023-01-19_001_config.json, sourcedata/figshare_29979727/2023-01-24_001_config.json, sourcedata/figshare_29979727/2023-01-25_001_config.json, sourcedata/figshare_29979727/2023-02-01_001_config.json, sourcedata/figshare_29979727/2023-02-02_001_config.json, sourcedata/figshare_29979727/2023-02-06_001_config.json, sourcedata/figshare_29979727/2023-02-08_001_config.json, sourcedata/figshare_29979727/2023-02-10_001_config.json, sourcedata/figshare_29979727/2023-02-15_001_config.json, sourcedata/figshare_29979727/2023-02-16_001_config.json, sourcedata/figshare_29979727/2023-12-12_001_config.json.
+  - Version in dataset_description.json set to 1.0.12 (was 1.0.11).
+
 1.0.11
   - Removed the remaining notes that described this dataset as unpublished (sourcedata/README, code/ notes); the licence of the source permits redistribution
 
