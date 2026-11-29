@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Left Ankle fNIRS MI Dataset",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of left ankle dorsiflexion and plantarflexion in healthy adults. Data were collected with a NIRx NIRSport2 system (760/850 nm, 10.1725 Hz, 8 sources and 8 detectors, 20 channels) placed over the motor cortex. This BIDS-NIRS (SNIRF) copy contains 12 raw acquisitions from the Left Ankle subset of a larger lower-limb knee and ankle motor imagery collection.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system at 760 and 850 nm and a sampling rate of 10.1725 Hz. The montage used 8 sources and 8 detectors (20 channels) placed over the motor cortex according to the 10-20 system. Participants performed motor imagery of left ankle dorsiflexion and plantarflexion. Raw acquisitions were converted to BIDS-NIRS (SNIRF) without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of left ankle dorsiflexion and plantarflexion in healthy adults. Data were collected with a NIRx NIRSport2 system (760/850 nm, 10.1725 Hz, 8 sources and 8 detectors, 20 channels) placed over the motor cortex. This BIDS-NIRS (SNIRF) copy contains 12 raw acquisitions from a larger public figshare release, with event markers for the motor imagery trials.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 at 10.1725 Hz using 8 sources and 8 detectors (20 channels, 760 and 850 nm) in a montage over the motor cortex following the 10-20 system. Participants performed motor imagery of left ankle dorsiflexion and plantarflexion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -77,8 +77,6 @@
     ".mat",
     ".md",
     ".nirs",
-    ".pdf",
-    ".png",
     ".prt",
     ".py",
     ".sh",
@@ -88,9 +86,8 @@
     ".txt",
     ".wl1",
     ".wl2",
-    ".xlsx",
     ".yml",
     ".zip"
   ],
-  "source_hash": "9e79f653837f1f6815b6463ba8271ba7fcfee1c5e04f6543487832612942f497"
+  "source_hash": "6fa67a1f1bcf5208c31f1e8f761a842a8bf49abfacda3d781e0bbe0f70b85d24"
 }
