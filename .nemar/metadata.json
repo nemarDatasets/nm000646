@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Left Ankle fNIRS MI Dataset",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of left ankle dorsiflexion and plantarflexion in healthy adults. Data were recorded with a NIRx NIRSport2 system (760/850 nm, 10.1725 Hz, 8 sources, 8 detectors, 20 channels) over the motor cortex. This copy is a BIDS-NIRS (SNIRF) conversion of the public figshare release, which is part of a larger lower-limb knee and ankle motor imagery collection.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system at 10.1725 Hz using 8 sources and 8 detectors (20 channels) at 760 and 850 nm. The montage followed the 10-20 system over the motor cortex. Participants performed motor imagery of left ankle dorsiflexion and plantarflexion. Raw SNIRF acquisitions were converted to BIDS without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of left ankle dorsiflexion and plantarflexion in healthy adults. Data were recorded with a NIRx NIRSport2 system (760/850 nm, 10.1725 Hz, 8 sources and 8 detectors, 20 channels) over the motor cortex. This copy is the Left Ankle subset of a larger lower-limb motor imagery release, converted to BIDS-NIRS (SNIRF) with event markers for the imagery trials.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system at 10.1725 Hz using 8 sources and 8 detectors (20 channels, 760 and 850 nm) placed over the motor cortex according to the 10-20 system. Participants performed motor imagery of left ankle dorsiflexion and plantarflexion. Raw SNIRF files were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,9 +34,9 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "Motor Cortex",
+      "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -89,5 +89,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "6fa67a1f1bcf5208c31f1e8f761a842a8bf49abfacda3d781e0bbe0f70b85d24"
+  "source_hash": "b90774499b9b25ec13a7ca1f7ae612fcaa85acd91f9aeb9daae8d34f8745d2a5"
 }
