@@ -39,6 +39,9 @@ Note on this quoted repository text: the associated paper (doi:10.3389/frobt.202
 - participants.tsv lists the 12 converted subjects. The release has no per-subject demographic table, so only participant_id is given.
 - Full-study cohort as stated in the paper (PMC12714601): "The study included 21 healthy participants (12 males and 9 females) with a mean age of 24 ± 2.1 years, along with one male participant (subject 22)" (clinical detail in the paper is not repeated here). This copy's 12 records are unmapped acquisitions, so no per-participant demographics are given.
 
+
+- Source archives under sourcedata/figshare_29979727/ (original NIRx exports and ZIPs, which retain acquisition date/time strings and formats the identifier screen cannot read) were removed from this public BIDS release on 2026-12-01; they remain available from the source repository (figshare 29979727). Only the converted SNIRF recordings are in this release.
+
 ## Conversion
 
 - SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.

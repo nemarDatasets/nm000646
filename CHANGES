@@ -1,3 +1,7 @@
+1.0.16 2026-12-01
+  - Removed the retained source archives under sourcedata/figshare_29979727/ (187 files incl. ZIPs with acquisition date/time strings and screen-unreadable .roh/.tri/.acc/.cmp/.prt formats) from the public release; originals remain at figshare 29979727. Converted SNIRF recordings unchanged.
+  - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
+
 1.0.15 2026-11-30
   - README and dataset_description.json: reconciled the cohort description (paper: 21 healthy participants plus subject 22; this copy: 12 unmapped left-ankle records) and recorded both ethics approval numbers given in the paper (AU/EA/2021/03/003 in Methods, AU/EA/2023/02/008 in the Ethics statement) as an unresolved discrepancy.
   - No data file changed.
