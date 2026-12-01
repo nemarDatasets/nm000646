@@ -42,6 +42,12 @@ Note on this quoted repository text: the associated paper (doi:10.3389/frobt.202
 
 - Source archives under sourcedata/figshare_29979727/ (original NIRx exports and ZIPs, which retain acquisition date/time strings and formats the identifier screen cannot read) were removed from this public BIDS release on 2026-12-01; they remain available from the source repository (figshare 29979727). Only the converted SNIRF recordings are in this release.
 
+
+## Identifier-screen inventory (unread formats in history)
+
+- Current tree: converted SNIRF recordings only (12 left-ankle records). The identifier screen reads all of them clean (NIRx 12/12, SNIRF 36/36, Homer .nirs 12/12, MATLAB 1/1 in the 2026-12-01 screen).
+- Not screened by format: .roh (x12) and .acc (x11) files inside the 12 source ZIPs that earlier versions of this dataset retained under sourcedata/figshare_29979727/ (2023-01-18_001.zip, 2023-01-19_001.zip, 2023-01-24_001.zip, 2023-01-25_001.zip, 2023-02-01_001.zip, 2023-02-02_001.zip, 2023-02-06_001.zip, 2023-02-08_001.zip, 2023-02-10_001.zip, 2023-02-15_001.zip, 2023-02-16_001.zip, 2023-12-12_001.zip). Those ZIPs are the original NIRx exports of the same 12 recordings converted here (raw optical files .wl1/.wl2, Homer .nirs, SNIRF, probeInfo and the .roh/.acc auxiliary files); they were removed from the current tree on 2026-12-01 because they retain acquisition date/time strings. They remain only in git history, which is why the committed screen still lists their inner .roh/.acc files as not screened. The dated source files themselves are no longer in the public tree; originals remain at figshare 29979727.
+
 ## Conversion
 
 - SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
