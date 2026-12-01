@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Left Ankle fNIRS MI Dataset",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of left-ankle dorsiflexion and plantarflexion. Data were recorded with a NIRx NIRSport2 system (760/850 nm, 10.1725 Hz, 8 sources and 8 detectors, 20 channels) over the motor cortex. This copy contains 12 raw SNIRF acquisitions converted to BIDS-NIRS, with 161 task events, from a larger lower-limb motor imagery data release.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 at 10.1725 Hz using wavelengths of 760 and 850 nm. The montage had 8 sources and 8 detectors forming 20 channels, placed over the motor cortex according to the 10-20 system. Participants performed motor imagery of left ankle dorsiflexion and plantarflexion. The raw SNIRF files were converted to BIDS-NIRS without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of left ankle dorsiflexion and plantarflexion in adults. Data were recorded with a NIRx NIRSport2 system at two wavelengths (760 and 850 nm) and converted to BIDS-NIRS (SNIRF format). The copy includes 12 raw acquisitions and event markers, and is one activity subset of a larger open-access lower-limb knee and ankle motor imagery dataset.",
+  "methods_description": "fNIRS signals were recorded with a NIRSport2 system (NIRx Medical Technologies) at about 10.17 Hz using 760 and 850 nm continuous-wave light, while participants performed motor imagery of left ankle dorsiflexion and plantarflexion. Raw SNIRF recordings were converted to BIDS without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,9 +34,7 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "near-infrared spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -79,5 +77,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "876877d34f03cb0fa07cd5a6defceedc3f0f29c935e526fd2be156010df7b27a"
+  "source_hash": "dc332a885bc196bd32fc5a11fd63bc0fc29788459808d44efbbdfd7cf95866bd"
 }
