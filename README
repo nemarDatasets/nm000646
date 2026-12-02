@@ -65,10 +65,10 @@ Note on this quoted repository text: the associated paper (doi:10.3389/frobt.202
 - 161 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
 - Condition labels found by the census: 0; 1.
 
-## Source data, code and quality checks (version 1.0.1)
+## Source data, code and quality checks
 
-- sourcedata/figshare_29979727/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- sourcedata/: retains the source licence record (sourcedata/LICENCE-source.txt), subject mapping (sourcedata/subject_map.tsv), and plain-text copy of the CC-BY paper (sourcedata/paper/10.3389_frobt.2025.1695169.txt). The original release archives formerly under sourcedata/figshare_29979727/ were removed from this public release on 2026-12-01 and remain available from figshare (https://doi.org/10.6084/m9.figshare.29979727.v1).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from a local download of figshare 29979727, review and quality reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
 - The paper itself (doi:10.3389/frobt.2025.1695169, CC-BY) is cited by DOI; its PDF is not included in this deposit.
