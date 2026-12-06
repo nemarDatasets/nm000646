@@ -1,5 +1,0 @@
-VERIFY: RESOLVED
-P1-1 RESOLVED configs/figshare_29979727.json (snapshot ef0f536838) exclude_regex "_(?:TLPBW|THPBW|TDTS|ZNORM)[^/]*\.snirf$", subject_from "stem", subjects_expected 12; census measure3 has 24 snirf = 12 raw + 12 processed, every processed file has a raw twin; bids/ has 12 subjects sub-p001..p012, raw only; gate_report.json subjects=12, hours=0.608 (census 0.61), roundtrip 12/12 data_exact, mne_ok 12/12, events 161=161, GATE_OK; STATE last line gated_ok
-P1-2 RESOLVED bids/README line 21 "Recordings converted: 12 of 12 ... subjects: 12; total duration: 0.608 h"; line 24 states the processed copies (filtered, z-normalised, 120 ch) are not converted and that each acquisition is labelled as its own subject without a participant mapping
-
-Notes (not required): README line 24 "the release does not map acquisitions to participants" understates the source (12 <stem>_description.json files carry a 'subject' field; 10 plain numeric); P2-1 (raw session without stimuli not named), P2-2 (trial_type meaning) still open; P2-3 resolved (task-motorimagery). No identifying values in bids/ text files.

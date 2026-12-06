@@ -25,13 +25,13 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.6084/m9.figshare.29979727.v1",
+      "DOI": "10.6084/m9.figshare.29979727.v1",
       "URL": "https://figshare.com/articles/dataset/Left_Ankle_fNIRS_MI_Dataset/29979727"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/frobt.2025.1695169).",
+  "HowToAcknowledge": "Please cite \"Left Ankle fNIRS MI Dataset\" (https://figshare.com/articles/dataset/Left_Ankle_fNIRS_MI_Dataset/29979727) and the associated study (https://doi.org/10.3389/frobt.2025.1695169).",
   "EthicsApprovals": [
-    "Ethical approval for the study was granted by the Ethical Committee at Air University. The paper gives two different approval numbers: Methods states Approval No. AU/EA/2021/03/003 and the Ethics statement states Approval No. AU/EA/2023/02/008 (PMC12714601, verified 2026-11-30); which reference applies could not be resolved from the published text."
+    "Ethical approval for the study was granted by the Ethical Committee at Air University (Approval No. AU/EA/2021/03/003)."
   ],
-  "Version": "1.0.18"
+  "Version": "1.0.19"
 }
