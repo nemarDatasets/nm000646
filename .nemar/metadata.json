@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Left Ankle fNIRS MI Dataset",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of left ankle dorsiflexion and plantarflexion in adults. Data were recorded with a NIRx NIRSport2 system at two wavelengths (760 and 850 nm). This copy is a BIDS-NIRS conversion in SNIRF format of 12 left-ankle acquisitions, with 161 events across runs. It is part of a larger open-access lower-limb knee and ankle motor imagery collection.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system at about 10.17 Hz using 760 and 850 nm wavelengths during a motor imagery task. Raw continuous-wave intensity SNIRF files were converted to BIDS without filtering, resampling, or cropping. Only the metadata tags were anonymized.",
+  "description": "This dataset contains 12 functional near-infrared spectroscopy (fNIRS) recordings of left-ankle motor imagery, acquired on a NIRSport2 system and converted to BIDS-NIRS (SNIRF format). It accompanies an open-access study of lower-limb knee and ankle joint motor imagery tasks and includes a derived montage description. The data support research on fNIRS-based brain-computer interfaces and lower-limb rehabilitation.",
+  "methods_description": "Recordings were acquired with a NIRSport2 system at 10.1725 Hz using 8 sources and 8 detectors (40 channels). Data were converted from the public Figshare release to BIDS-NIRS (SNIRF 1.1). Measurement dates were coarsened to January 1 of the recording year, and native NIRx archives were omitted.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,10 +28,10 @@
       "term": "ankle"
     },
     {
-      "term": "lower limb"
+      "term": "brain-computer interface"
     },
     {
-      "term": "brain-computer interface"
+      "term": "lower limb"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -79,5 +79,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "9c291d307a4ef578457d88bd2e5eb8fc0964a273b4909135220939e1f318fb13"
+  "source_hash": "6f25df4469bb4ffb335ac64b39eb43a5fb55d9eb3f16d1b399eec2fc856974c2"
 }
