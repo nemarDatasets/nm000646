@@ -1,4 +1,3 @@
-# Conversion and verification utilities
+# Conversion & Processing Code
 
-- `conversion/`: BIDS-NIRS conversion scripts and configuration.
-- `summary.json`: participant, recording, and duration summary.
+Reproducible BIDS-NIRS SNIRF conversion configuration and scripts (`code/conversion/`, `code/processing/`, `code/qc/`). Upstream raw archives are cited via `SourceDatasets` in `dataset_description.json`.
