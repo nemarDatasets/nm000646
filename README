@@ -2,17 +2,56 @@
 
 ## Overview
 
-BIDS-NIRS (`BIDS 1.10.0`, `DatasetType: raw`, SNIRF 1.1) conversion of `12` continuous-wave fNIRS recording(s) across `12` participant(s) (`0.6081` hours) from `10.6084/m9.figshare.29979727.v1` (Version `1`, `CC-BY-4.0`), accompanying `10.3389/frobt.2025.1695169`.
+BIDS-NIRS 1.10.0 raw dataset of 12 continuous-wave fNIRS recordings from 12 subjects (`sub-p001` through `sub-p012`) performing left-ankle motor imagery (`task-motorimagery`). There are no session labels. Each recording is a SNIRF 1.1 file with 40 `NIRSCWAMPLITUDE` channels at 10.1725 Hz, acquired with 8 sources, 8 detectors, 20 source-detector pairs, and wavelengths 760.0 nm and 850.0 nm. Total recording duration is 0.6081 hours. Measurement dates are coarsened to January 1 of the recording year.
 
-- **Cohort and recordings (`12` participant(s), `12` SNIRF recording(s), `0.6081` hours):** Converts all `12` raw continuous-wave `left-ankle (`Left Ankle`)` motor-imagery (`task-motorimagery`) fNIRS recordings from the pinned Figshare deposit (`10.6084/m9.figshare.29979727.v1`), representing the `12`-participant `left-ankle (`Left Ankle`)` release subset of the `22`-participant multi-joint cohort (`21` healthy adults plus `1` participant with a right above-knee amputation) described in `https://doi.org/10.3389/frobt.2025.1695169`. Acquired on a NIRx NIRSport2 system at `10.1725 Hz` across `8` sources and `8` detectors (`20` source-detector pairs measured at `760.0` nm and `850.0` nm = `40` `NIRSCWAMPLITUDE` channels per SNIRF file, `units: n/a`). SNIRF `MeasurementDate` tags are coarsened to `January 1` of the recording year (`YYYY-01-01`). Includes `derivatives/fnirs-montage/` and a 4-file regular-Git `derivatives/neuralreport/` quality-control summary. NeuralReport QC (`derivatives/neuralreport/`): `qc_passed=True` (`12/12` SNIRF recordings loaded).
-- **Omitted upstream files:** Native NIRx `.zip` source archives (containing `.roh`, `.acc`, `.wl1`, `.wl2`, and `_config.hdr` headers with day-level acquisition dates and clock timestamps), duplicate Homer `.nirs` and filtered derivative `.snirf` copies, `_probeInfo.mat` and `_lsl.tri` auxiliary files, `.csv`/`.xlsx` summary tables, and internal `sourcedata/` crosswalk files are omitted from this BIDS repository and remain available at `https://doi.org/10.6084/m9.figshare.29979727.v1`.
+The source release is Figshare dataset [10.6084/m9.figshare.29979727.v1](https://doi.org/10.6084/m9.figshare.29979727.v1), Version 1, under CC-BY-4.0. The associated publication is [10.3389/frobt.2025.1695169](https://doi.org/10.3389/frobt.2025.1695169).
 
-## Upstream data citation and published study
+## Subjects, recordings, channels, and sampling rates
 
-- **Upstream dataset (`SourceDatasets`):** Gilani, Hammad; Khan, Haroon; Minhas, Hamza Shabbir; Naseer, Noman; Mirtaheri, Peyman (2025). "Left Ankle fNIRS MI Dataset". Figshare, Version 1, https://doi.org/10.6084/m9.figshare.29979727.v1 (`CC-BY-4.0`). (Figshare author display names list first creator as Hammad Nazeer / Hammad Gilani.)
-- **Published study (`ReferencesAndLinks`):** Khan, H., Minhas, H. S., Naseer, N., Nazeer, H., & Mirtaheri, P. (2025). *Open-access fNIRS dataset for motor imagery of lower-limb knee and ankle joint tasks*. *Frontiers in Robotics and AI*, https://doi.org/10.3389/frobt.2025.1695169.
+`participants.tsv` contains exactly these subjects: `sub-p001`, `sub-p002`, `sub-p003`, `sub-p004`, `sub-p005`, `sub-p006`, `sub-p007`, `sub-p008`, `sub-p009`, `sub-p010`, `sub-p011`, and `sub-p012`.
 
-## Licence and ethics status
+Every subject has one recording and no session:
 
-- **Licence recorded for this deposit:** `CC-BY-4.0` (matching the upstream release `10.6084/m9.figshare.29979727.v1` Version `1` and covering the converted BIDS-NIRS files and `derivatives/neuralreport/`; see `LICENSE`).
-- **Ethics approvals recorded in `dataset_description.json`:** `"Ethical approval for the study was granted by the Ethical Committee at Air University (Approval No. AU/EA/2021/03/003)."`; `"Ethical approval for the study was granted by the Ethical Committee at Air University (Approval No. AU/EA/2023/02/008)."` (see `10.3389/frobt.2025.1695169`).
+| Subject | Recording | Channels | Sampling rate (Hz) |
+|---|---|---:|---:|
+| sub-p001 | `sub-p001/nirs/sub-p001_task-motorimagery_nirs.snirf` | 40 | 10.1725 |
+| sub-p002 | `sub-p002/nirs/sub-p002_task-motorimagery_nirs.snirf` | 40 | 10.1725 |
+| sub-p003 | `sub-p003/nirs/sub-p003_task-motorimagery_nirs.snirf` | 40 | 10.1725 |
+| sub-p004 | `sub-p004/nirs/sub-p004_task-motorimagery_nirs.snirf` | 40 | 10.1725 |
+| sub-p005 | `sub-p005/nirs/sub-p005_task-motorimagery_nirs.snirf` | 40 | 10.1725 |
+| sub-p006 | `sub-p006/nirs/sub-p006_task-motorimagery_nirs.snirf` | 40 | 10.1725 |
+| sub-p007 | `sub-p007/nirs/sub-p007_task-motorimagery_nirs.snirf` | 40 | 10.1725 |
+| sub-p008 | `sub-p008/nirs/sub-p008_task-motorimagery_nirs.snirf` | 40 | 10.1725 |
+| sub-p009 | `sub-p009/nirs/sub-p009_task-motorimagery_nirs.snirf` | 40 | 10.1725 |
+| sub-p010 | `sub-p010/nirs/sub-p010_task-motorimagery_nirs.snirf` | 40 | 10.1725 |
+| sub-p011 | `sub-p011/nirs/sub-p011_task-motorimagery_nirs.snirf` | 40 | 10.1725 |
+| sub-p012 | `sub-p012/nirs/sub-p012_task-motorimagery_nirs.snirf` | 40 | 10.1725 |
+
+## Derivatives
+
+- `derivatives/fnirs-montage/` contains one fsaverage-space optode/channel montage shared by all 12 recordings. It has 8 sources, 8 detectors, 40 channels, and no short channels; all 12 recordings have usable positions.
+- `derivatives/neuralreport/` contains the quality-control report. It loaded 12/12 recordings, with `qc_passed=true`, 40 channels per recording, and 10.1725 Hz.
+
+## Directory layout
+
+```text
+dataset_description.json       Dataset metadata and citations
+participants.tsv and .json     Subject inventory and field definition
+task-motorimagery_events.json  Event-field definitions
+sub-p*/nirs/                   One SNIRF, channels.tsv, events.tsv, nirs.json, optodes.tsv, and coordsystem.json per subject
+derivatives/fnirs-montage/     Optode/channel montage derivative
+derivatives/neuralreport/      QC report and summary
+code/                          Conversion, processing, and QC code/configuration
+CHANGES                        Versioned changelog
+LICENSE                        CC-BY-4.0 license notice
+```
+
+The native upstream archives, MATLAB auxiliary files, duplicate processed recordings, and source summary tables are not part of this repository; the public upstream release remains the authoritative source for those files.
+
+## Upstream citation
+
+Gilani, Hammad; Khan, Haroon; Minhas, Hamza Shabbir; Naseer, Noman; Mirtaheri, Peyman (2025). *Left Ankle fNIRS MI Dataset*. Figshare, Version 1, [doi:10.6084/m9.figshare.29979727.v1](https://doi.org/10.6084/m9.figshare.29979727.v1). Please also cite Khan et al. (2025), *Open-access fNIRS dataset for motor imagery of lower-limb knee and ankle joint tasks*, *Frontiers in Robotics and AI*, [doi:10.3389/frobt.2025.1695169](https://doi.org/10.3389/frobt.2025.1695169).
+
+## Licence and ethics
+
+This repository records `CC-BY-4.0`; see `LICENSE`. The dataset description records Air University ethics approvals AU/EA/2021/03/003 and AU/EA/2023/02/008.
