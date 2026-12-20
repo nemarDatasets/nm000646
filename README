@@ -41,7 +41,7 @@ task-motorimagery_events.json  Event-field definitions
 sub-p*/nirs/                   One SNIRF, channels.tsv, events.tsv, nirs.json, optodes.tsv, and coordsystem.json per subject
 derivatives/fnirs-montage/     Optode/channel montage derivative
 derivatives/neuralreport/      QC report and summary
-code/                          Conversion, processing, and QC code/configuration
+code/                          Conversion, processing, and QC code/ scripts and configuration
 CHANGES                        Versioned changelog
 LICENSE                        CC-BY-4.0 license notice
 ```

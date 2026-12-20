@@ -1,4 +1,4 @@
-1.0.21	2026-12-20
+1.0.22	2026-12-20
   - Gate v3.0 cure: reconciled the single root README with the exact 12-subject, 12-recording tree; documented every recording's 40 channels and 10.1725 Hz sampling rate; removed phantom source paths and internal provenance labels; and made conversion inputs explicit CLI arguments.
   - Updated dataset_description.json to Version 1.0.21 and neutralized the montage derivative's generator labels without changing recordings or source data.
 
@@ -74,7 +74,7 @@
 1.0.3
   - Metadata enrichment (2026-11-11), additions only: nothing already in the deposit was changed.
   - derivatives/fnirs-montage/: fNIRS montage derivative added (31 text file(s), checked against its MANIFEST.sha256 and the montage QA).
-  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
+  - Provenance (inputs, sha256s, code version): conversion provenance metadata.
 
 1.0.2
   - Paper/report match (2026-11-08): added a fact-by-fact comparison and the README section "Paper and verification".
