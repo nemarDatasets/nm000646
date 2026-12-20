@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Left Ankle fNIRS MI Dataset",
-  "description": "A BIDS-NIRS conversion of continuous-wave fNIRS recordings from 12 subjects performing left-ankle motor imagery. Each recording contains 40 channels (8 sources, 8 detectors, wavelengths 760 and 850 nm) sampled at 10.1725 Hz. Derivatives include a shared fsaverage-space optode/channel montage and a quality-control report.",
-  "methods_description": "Continuous-wave fNIRS was acquired with 8 sources and 8 detectors forming 20 source-detector pairs (40 channels) at 760 nm and 850 nm, sampled at 10.1725 Hz and stored as SNIRF 1.1 files. Participants performed left-ankle motor imagery. The upstream release was converted to BIDS-NIRS.",
+  "description": "A BIDS-NIRS conversion of continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 12 participants performing left-ankle motor imagery. Each recording contains 40 channels sampled at 10.1725 Hz, acquired with 8 sources and 8 detectors at 760 and 850 nm. The release includes a shared fsaverage-space optode montage and a quality-control report as derivatives.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 8 sources and 8 detectors forming 20 source-detector pairs at wavelengths of 760 nm and 850 nm, sampled at 10.1725 Hz and stored as SNIRF 1.1 files. Participants performed left-ankle motor imagery in a single recording each, with no sessions.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -80,5 +80,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "431bf2f630672c40ee957914a7c2cad2ed1f5758f7488bfc3fa0c51e0fb2eea6"
+  "source_hash": "4ae9863324f660be18688c295461e404674c39aad6a301698eeec4c81aa52d56"
 }
