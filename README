@@ -12,6 +12,8 @@ The source release is Figshare dataset [10.6084/m9.figshare.29979727.v1](https:/
 
 Every subject has one recording and no session:
 
+Event sidecars (`*_events.tsv`) are present for `sub-p001` through `sub-p011` (11 files). `sub-p012` has no event sidecar.
+
 | Subject | Recording | Channels | Sampling rate (Hz) |
 |---|---|---:|---:|
 | sub-p001 | `sub-p001/nirs/sub-p001_task-motorimagery_nirs.snirf` | 40 | 10.1725 |
@@ -38,7 +40,7 @@ Every subject has one recording and no session:
 dataset_description.json       Dataset metadata and citations
 participants.tsv and .json     Subject inventory and field definition
 task-motorimagery_events.json  Event-field definitions
-sub-p*/nirs/                   One SNIRF, channels.tsv, events.tsv, nirs.json, optodes.tsv, and coordsystem.json per subject
+sub-p*/nirs/                   One SNIRF, channels.tsv, nirs.json, optodes.tsv, and coordsystem.json per subject; *_events.tsv for sub-p001..sub-p011 only
 derivatives/fnirs-montage/     Optode/channel montage derivative
 derivatives/neuralreport/      QC report and summary
 code/                          Conversion, processing, and QC code/ scripts and configuration
