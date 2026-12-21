@@ -2,7 +2,7 @@
 
 ## Overview
 
-BIDS-NIRS 1.10.0 raw dataset of 12 continuous-wave fNIRS recordings from 12 subjects (`sub-p001` through `sub-p012`) performing left-ankle motor imagery (`task-motorimagery`). There are no session labels. Each recording is a SNIRF 1.1 file with 40 `NIRSCWAMPLITUDE` channels at 10.1725 Hz, acquired with 8 sources, 8 detectors, 20 source-detector pairs, and wavelengths 760.0 nm and 850.0 nm. Total recording duration is 0.6081 hours. Measurement dates are coarsened to January 1 of the recording year.
+BIDS-NIRS 1.10.0 raw dataset of 12 continuous-wave fNIRS recordings from 12 subjects (`sub-p001` through `sub-p012`) performing left-ankle motor imagery (`task-motorimagery`). There are no session labels. Each recording is a SNIRF 1.1 file with 40 `NIRSCWAMPLITUDE` channels at 10.17 Hz (10.1725 Hz exact), acquired with 8 sources, 8 detectors, 20 source-detector pairs, and wavelengths 760.0 nm and 850.0 nm. Total recording duration is 0.6081 hours. Measurement dates are coarsened to January 1 of the recording year.
 
 The source release is Figshare dataset [10.6084/m9.figshare.29979727.v1](https://doi.org/10.6084/m9.figshare.29979727.v1), Version 1, under CC-BY-4.0. The associated publication is [10.3389/frobt.2025.1695169](https://doi.org/10.3389/frobt.2025.1695169).
 
