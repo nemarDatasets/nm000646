@@ -1,3 +1,6 @@
+1.0.27	2026-12-21
+	- Neutralized workspace labels and truncation helper in conversion scripts.
+
 1.0.26	2026-12-21	- Clarified in README that events.tsv is present for sub-p001 through sub-p011 only (absent for sub-p012).
 
 1.0.25	2026-12-21
