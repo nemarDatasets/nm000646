@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Left Ankle fNIRS MI Dataset",
-  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset of 12 participants performing left-ankle motor imagery. Continuous-wave recordings were acquired with 8 sources and 8 detectors (20 source-detector pairs, 40 channels) at 760 and 850 nm and a sampling rate of about 10.17 Hz. The dataset includes a shared fsaverage-space optode montage and a quality-control report, and supports research on lower-limb motor imagery and brain-computer interfaces.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 8 sources and 8 detectors forming 20 source-detector pairs at wavelengths of 760 nm and 850 nm, sampled at 10.1725 Hz. Each of the 12 subjects completed one left-ankle motor imagery recording, stored as SNIRF 1.1 files. Ethical approval was granted by the Ethical Committee at Air University.",
+  "description": "This dataset contains continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 12 participants performing left-ankle motor imagery. Each recording is stored in SNIRF format with 40 channels (8 sources, 8 detectors) at wavelengths of 760 and 850 nm, sampled at about 10.17 Hz. The dataset is a BIDS-NIRS conversion of a public Figshare release and includes a shared fsaverage-space montage derivative and a quality-control report.",
+  "methods_description": "Continuous-wave fNIRS was acquired with 8 sources and 8 detectors forming 20 source-detector pairs, at 760 nm and 850 nm and a sampling rate of 10.1725 Hz, while participants performed left-ankle motor imagery. Total recording duration is about 0.61 hours across 12 subjects.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,6 +22,9 @@
       "term": "fNIRS"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
       "term": "motor imagery"
     },
     {
@@ -32,11 +35,6 @@
     },
     {
       "term": "brain-computer interface"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -80,5 +78,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "2d02e8dd5818a3465164fe7cb16b024cdd1923ddd3d99efda9d0adbf35614ab9"
+  "source_hash": "9b380ca9098e0e4ebc77157e78678a21b9050bdb16881b178677c39d27bcc4e7"
 }
