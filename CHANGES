@@ -1,3 +1,6 @@
+1.0.25	2026-12-21
+	- Removed internal runtime metadata fields from summary.json.
+
 1.0.24	2026-12-21
   - Scrubbed internal infrastructure, pipeline, and personal identifiers from the public conversion code and neuralreport summary; neutralized the converter package name and preserved all recordings and source data.
 
