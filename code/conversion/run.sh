@@ -9,4 +9,4 @@ ROOT=$(cd "$1" && pwd); SOURCE=$2; OUT=$3; WORK=${4:-$(mktemp -d)}
 HERE=$ROOT/code/conversion
 cd "$HERE/scripts"
 python "$HERE/reproduce.py" --id figshare_29979727 --source "$SOURCE" --inputs "$HERE/inputs" \
-  --out "$OUT" --work "$WORK" --config "fnirs_bids/configs/figshare_29979727.json" --commit ef0f536838
+  --out "$OUT" --work "$WORK" --config "bids_nirs/configs/figshare_29979727.json" --commit ef0f536838

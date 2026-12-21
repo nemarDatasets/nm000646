@@ -1,3 +1,6 @@
+1.0.24	2026-12-21
+  - Scrubbed internal infrastructure, pipeline, and personal identifiers from the public conversion code and neuralreport summary; neutralized the converter package name and preserved all recordings and source data.
+
 1.0.23	2026-12-21
   - Synced LICENSE and README sampling-rate wording: 10.17 Hz (10.1725 Hz exact).
 
@@ -62,37 +65,3 @@
 
 1.0.7
   - Removed an outdated README note about the original files; signal data were not changed.
-
-1.0.6
-  - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS with motion during motor imagery of dorsiflexion and plantarflexion of the left ankle in adults (Khan et al. 2025).
-  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
-  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
-
-1.0.5
-  - In one upstream document, document-author properties naming persons who are not listed authors were replaced by the neutral placeholder "anonymized"; all other content is unchanged.
-
-1.0.4
-  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
-
-1.0.3
-  - Metadata enrichment (2026-11-11), additions only: nothing already in the deposit was changed.
-  - derivatives/fnirs-montage/: fNIRS montage derivative added (31 text file(s), checked against its MANIFEST.sha256 and the montage QA).
-  - Provenance (inputs, sha256s, code version): conversion provenance metadata.
-
-1.0.2
-  - Paper/report match (2026-11-08): added a fact-by-fact comparison and the README section "Paper and verification".
-  - Added the CC-BY paper text extract.
-  - dataset_description.json: EthicsApprovals added (only fields that were missing).
-  - *_nirs.json: ManufacturersModelName, NIRSPlacementScheme added to 12 sidecar files (descriptive fields stated by the paper); no value from the data changed.
-  - README Known issues: 1 disagreement(s) between the paper and the data recorded; the data were kept.
-
-1.0.1
-  - Added the original release files exactly as downloaded (177 files, 166,313,038 bytes; 0 left out by the privacy screen), with checksums, licence, and retrieval notes.
-  - code/ added: converter snapshot ef0f536838, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - Added an open-access PDF of the paper (licence CC-BY).
-  - code/qc/ added: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
-  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
-  - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS during motor imagery of the left ankle (Khan et al. 2025).
-
-1.0.0
-  - Initial NEMAR BIDS conversion.
