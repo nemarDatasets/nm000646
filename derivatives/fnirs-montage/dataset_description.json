@@ -16,7 +16,7 @@
   "SourceDatasets": [
     {
       "URL": "bids:raw:",
-      "Version": "9756f56a8ef974640ef242450e5c6b97eab4ca9e"
+      "Version": "1.0.28"
     }
   ],
   "HowToAcknowledge": "Cite the source dataset (see ../../dataset_description.json)."

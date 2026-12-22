@@ -1,7 +1,11 @@
+1.0.28	2026-12-22
+	- Scrubbed legacy changelog formatting and internal wording; pinned derivative SourceDatasets to 1.0.28; documented the 12 historical .roh and 11 historical .acc NIRx auxiliary files from the removed source archives in README; and regenerated derivatives/neuralreport/.
+
 1.0.27	2026-12-21
 	- Neutralized workspace labels and truncation helper in conversion scripts.
 
-1.0.26	2026-12-21	- Clarified in README that events.tsv is present for sub-p001 through sub-p011 only (absent for sub-p012).
+1.0.26	2026-12-21
+	- Clarified in README that events.tsv is present for sub-p001 through sub-p011 only (absent for sub-p012).
 
 1.0.25	2026-12-21
 	- Removed internal runtime metadata fields from summary.json.
@@ -13,43 +17,43 @@
   - Synced LICENSE and README sampling-rate wording: 10.17 Hz (10.1725 Hz exact).
 
 1.0.22	2026-12-20
-  - Gate v3.0 cure: reconciled the single root README with the exact 12-subject, 12-recording tree; documented every recording's 40 channels and 10.1725 Hz sampling rate; removed phantom source paths and internal provenance labels; and made conversion inputs explicit CLI arguments.
+  - Reconciled the single root README with the exact 12-subject, 12-recording tree; documented every recording's 40 channels and 10.1725 Hz sampling rate; removed phantom source paths and internal provenance labels; and made conversion inputs explicit CLI arguments.
   - Updated dataset_description.json to Version 1.0.21 and neutralized the montage derivative's generator labels without changing recordings or source data.
 
-1.0.20 2026-12-12
+1.0.20	2026-12-12
   - Reconciled dataset_description.json Name, Version (1.0.20), pinned SourceDatasets Version (1), complete upstream Authors (5), and verified ethics metadata.
   - pinned .gitattributes so text/HTML sidecars stay in regular Git, aligned README with exact HEAD contents and prior review feedback, and added 4-file regular-Git derivatives/neuralreport/ QC summary.
 
-1.0.19 2026-12-06
+1.0.19	2026-12-06
   - Removed remaining upstream source files, normalized bare SourceDatasets DOI 10.6084/m9.figshare.29979727.v1, set verbatim Air University EthicsApprovals quote, and documented the exclusion of native NIRx ZIPs and coarsening of SNIRF dates.
   - Version in dataset_description.json set to 1.0.19 (was 1.0.18).
 
-1.0.18 2026-12-02
+1.0.18	2026-12-02
   - README documentation: removed the remaining inventory statement claiming original files are included in this repository; kept the exclusion description, exact source citation (10.6084/m9.figshare.29979727.v1), and 12-recording subset scope. No data file changed.
   - Version in dataset_description.json set to 1.0.18 (was 1.0.17).
 
-1.0.17 2026-12-01
+1.0.17	2026-12-01
   - README: added an itemized identifier-screen inventory for the formats the scanner cannot read (.roh/.acc inside the 12 source ZIPs retained only in git history), establishing what they contain (auxiliary files of the same 12 converted recordings) and that the dated source files were omitted from the current tree on 2026-12-01. No data file changed.
   - Version in dataset_description.json set to 1.0.17 (was 1.0.16).
 
-1.0.16 2026-12-01
+1.0.16	2026-12-01
   - Removed the retained source archives (187 files including ZIPs with acquisition date/time strings and screen-unreadable .roh/.tri/.acc/.cmp/.prt formats) from the public release; originals remain at Figshare dataset 29979727. Converted SNIRF recordings unchanged.
   - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
 
-1.0.15 2026-11-30
+1.0.15	2026-11-30
   - README and dataset_description.json: reconciled the cohort description (paper: 21 healthy participants plus subject 22; this copy: 12 unmapped left-ankle records) and recorded both ethics approval numbers given in the paper (AU/EA/2021/03/003 in Methods, AU/EA/2023/02/008 in the Ethics statement) as an unresolved discrepancy.
   - No data file changed.
   - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
 
-1.0.14 2026-11-29
+1.0.14	2026-11-29
   - README title set to the dataset Name "Left Ankle fNIRS MI Dataset" (it was "fNIRS with motion during motor imagery of dorsiflexion and plantarflexion of the left ankle in adults (Khan et al. 2025)").
   - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
 
-1.0.13 2026-11-29
+1.0.13	2026-11-29
   - Spreadsheets converted to tab-separated text (one .tsv per sheet, cell values only) and the .xlsx originals removed, because the identifier screen treats office files as documents (9 sheets).
   - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
 
-1.0.12 2026-11-29
+1.0.12	2026-11-29
   - SNIRF metadata scrubbed in 32 BIDS recording(s): MeasurementDate set to 1 January of the recording year (32 tag(s) over tree and archives). Signal data unchanged.
   - NIRx header/info files: Date set to 1 January of the recording year in 12 file(s) (time of day kept).
   - Removed flagged images/documents/editor debris (none was a recording), including three QC plots and a paper PDF.

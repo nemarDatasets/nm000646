@@ -8,5 +8,11 @@
       "Version": "0.1.0",
       "CodeURL": "https://github.com/facebookresearch/neuroai"
     }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "bids:raw:",
+      "Version": "1.0.28"
+    }
   ]
 }
