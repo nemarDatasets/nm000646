@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Left Ankle fNIRS MI Dataset",
-  "description": "This dataset contains continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 12 participants performing left-ankle motor imagery. Each recording has 40 channels (8 sources, 8 detectors) at wavelengths of 760 and 850 nm, sampled at about 10.17 Hz and stored in SNIRF format. It is a BIDS-NIRS conversion of a public figshare release and includes an fsaverage-space montage derivative and a quality-control report.",
-  "methods_description": "Continuous-wave fNIRS was acquired with 8 sources and 8 detectors forming 20 source-detector pairs, at 760 nm and 850 nm and a sampling rate of 10.1725 Hz. Participants performed left-ankle motor imagery in a single session each. Recordings are stored as SNIRF 1.1 files with event sidecars for 11 of the 12 subjects.",
+  "description": "A BIDS-NIRS formatted dataset of continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 12 participants performing left-ankle motor imagery. Each recording contains 40 channels (8 sources, 8 detectors) sampled at about 10.17 Hz at 760 and 850 nm, totaling roughly 0.61 hours of data. The release includes an fsaverage-space optode montage and a quality-control report as derivatives.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 8 sources and 8 detectors forming 20 source-detector pairs (40 channels with wavelengths of 760 and 850 nm) at 10.1725 Hz, stored as SNIRF 1.1 files while participants performed left-ankle motor imagery. Event sidecars are provided for 11 of the 12 subjects.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,9 +34,7 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "near-infrared spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -80,5 +78,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "0d993fdadb6e3eecf4475f8a06f393b477b9f7b63b89e5b84e23fafb22191fb5"
+  "source_hash": "b82e77c3708375aed8ac1d9a5910020a842edb3d4a923f83a34a92d6540966c3"
 }
