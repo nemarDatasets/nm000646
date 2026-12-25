@@ -1,3 +1,7 @@
+1.0.29	2026-12-25
+	- Added the 10 raw recordings missing from earlier versions (sub-p013 to sub-p022), so all 22 participants of the source release are present. Same-named upstream files had been reduced to one per name. Existing recordings are unchanged.
+	- Extended participants.tsv and derivatives/fnirs-montage/ to 22 subjects, regenerated derivatives/neuralreport/, and rewrote README with source, participant, event and ethics details.
+
 1.0.28	2026-12-22
 	- Scrubbed legacy changelog formatting and internal wording; pinned derivative SourceDatasets to 1.0.28; documented the 12 historical .roh and 11 historical .acc NIRx auxiliary files from the removed source archives in README; and regenerated derivatives/neuralreport/.
 

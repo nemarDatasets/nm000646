@@ -25,9 +25,9 @@ fsaverage MRI (FreeSurfer surface RAS) coordinates in millimetres. fsaverage's t
 
 ## This dataset
 
-- Montages written: 1 (T2: 1); hours covered (EEGDash census, readable recordings): 0.61.
+- Montages written: 1 (T2: 1); hours covered (readable recordings): 1.12
 - Heuristic tiers present: none.
-- Raw optodes.tsv files with a fsaverage counterpart: 12; skipped: 0.
-- Recordings: 12; without usable positions: 0.
+- Raw optodes.tsv files with a fsaverage counterpart: 22; skipped: 0.
+- Recordings: 22; without usable positions: 0.
 
 Short channels: `short_channel` is true when the source-detector distance in the recording's own coordinates is below 15 mm.
