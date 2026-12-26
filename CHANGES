@@ -1,3 +1,5 @@
+1.0.30	2026-12-26
+	- Repacked all 22 SNIRF files into clean HDF5 setting MeasurementDate to 1985-01-01 (MeasurementTime 00:00:00) with zero residual YYYY-MM-DD bytes, and regenerated the 22/22 regular-Git derivatives/neuralreport QC report.
 1.0.29	2026-12-25
 	- Added the 10 raw recordings missing from earlier versions (sub-p013 to sub-p022), so all 22 participants of the source release are present. Same-named upstream files had been reduced to one per name. Existing recordings are unchanged.
 	- Extended participants.tsv and derivatives/fnirs-montage/ to 22 subjects, regenerated derivatives/neuralreport/, and rewrote README with source, participant, event and ethics details.
