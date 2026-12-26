@@ -50,7 +50,7 @@ The paper describes a 45 s initial rest, three cycles of 5 s plantarflexion imag
 
 ## What was converted
 
-All 22 raw SNIRF recordings of the release were converted. Signals, time vectors, stimulus groups and probe geometry are unchanged. The subject identifier in each SNIRF file is the BIDS label without the `sub-` prefix, and `MeasurementDate` is coarsened to January 1 of the recording year.
+All 22 raw SNIRF recordings of the release were converted. Signals, time vectors, stimulus groups and probe geometry are unchanged. The subject identifier in each SNIRF file is the BIDS label without the `sub-` prefix, and `MeasurementDate` is anonymized to `1985-01-01` (`MeasurementTime` `00:00:00`).
 
 Versions before 1.0.29 held only 12 of the 22 recordings: participants recorded on the same day have files with the same name upstream, and only one file per name had been kept. `sub-p013` to `sub-p022` were added in version 1.0.29; earlier subjects are unchanged.
 
