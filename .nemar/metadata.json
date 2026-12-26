@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Left Ankle fNIRS MI Dataset",
-  "description": "A continuous-wave fNIRS dataset of 22 participants performing motor imagery of the left ankle (plantarflexion and dorsiflexion imagery). Recordings were acquired with a NIRx NIRSport2 system (8 sources, 8 detectors, 760 and 850 nm) and are provided in BIDS-NIRS format as SNIRF files with probe geometry. The dataset is part of a larger project on lower-limb knee and ankle motor imagery for brain-computer interface applications.",
-  "methods_description": "Raw-intensity fNIRS was recorded at about 10.17 Hz with 20 source-detector pairs (40 channels) using a NIRx NIRSport2. The paradigm comprised a 45 s initial rest, three cycles of 5 s plantarflexion imagery, 10 s rest, 5 s dorsiflexion imagery and 10 s rest, and a 45 s final rest.",
+  "description": "A continuous-wave fNIRS dataset of 22 participants performing motor imagery of the left ankle (plantarflexion and dorsiflexion imagery), recorded with a NIRx NIRSport2 system (8 sources, 8 detectors, 760 and 850 nm). The data are organized in BIDS-NIRS format as SNIRF files with channel, optode, and event metadata. The dataset supports research on lower-limb motor imagery and fNIRS-based brain-computer interfaces and rehabilitation.",
+  "methods_description": "Raw-intensity fNIRS was acquired at about 10.17 Hz with a NIRx NIRSport2 (8 sources, 8 detectors, 20 source-detector pairs, 760 and 850 nm). The paradigm had a 45 s initial rest, three cycles of 5 s plantarflexion imagery, 10 s rest, 5 s dorsiflexion imagery and 10 s rest, and a 45 s final rest.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -67,7 +67,7 @@
     "nirs"
   ],
   "sizes": [
-    "24.62 MB (23 files)"
+    "74.53 MB (45 files)"
   ],
   "formats": [
     ".html",
@@ -80,5 +80,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "536e8a1fd1c115dae06b6687be457b35f5ce037e8bc1ce85bde7f85f65f1b2f6"
+  "source_hash": "879dc8030f8fa17e2412d604a121636bc93915e7b20afefd8d4bec544e5f51c7"
 }
