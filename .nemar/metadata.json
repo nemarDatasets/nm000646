@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Left Ankle fNIRS MI Dataset",
-  "description": "Continuous-wave fNIRS recordings from 22 participants performing motor imagery of the left ankle (plantarflexion and dorsiflexion imagery), converted to BIDS-NIRS. Data were acquired with a NIRx NIRSport2 system (8 sources, 8 detectors, 760 and 850 nm) and are stored as SNIRF files with probe geometry and event annotations where available. The dataset is part of a larger open-access collection on lower-limb knee and ankle motor imagery for brain-computer interface research.",
-  "methods_description": "Recordings used a NIRx NIRSport2 continuous-wave system with 8 sources, 8 detectors and 20 source-detector pairs (40 channels) at about 10.17 Hz, using wavelengths of 760 and 850 nm. The paradigm comprised a 45 s initial rest, three cycles of 5 s plantarflexion imagery, 10 s rest, 5 s dorsiflexion imagery and 10 s rest, then a 45 s final rest.",
+  "description": "This dataset contains continuous-wave fNIRS recordings from 22 participants performing motor imagery of the left ankle (plantarflexion and dorsiflexion imagery). Data were acquired with a NIRx NIRSport2 system (8 sources, 8 detectors, 760 and 850 nm) and converted to BIDS-NIRS from the public Figshare release. It supports research on lower-limb motor imagery and fNIRS-based brain-computer interfaces and rehabilitation.",
+  "methods_description": "Recordings were acquired with a NIRx NIRSport2 continuous-wave system with 8 sources, 8 detectors and 20 source-detector pairs (40 channels) at about 10.17 Hz, using wavelengths of 760 and 850 nm. The paradigm comprised a 45 s initial rest, three cycles of 5 s plantarflexion imagery, 10 s rest, 5 s dorsiflexion imagery and 10 s rest, then a 45 s final rest.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,7 +34,7 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "SNIRF"
+      "term": "near-infrared spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -65,7 +65,7 @@
     "nirs"
   ],
   "sizes": [
-    "74.53 MB (45 files)"
+    "49.91 MB (23 files)"
   ],
   "formats": [
     ".html",
@@ -78,5 +78,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "05659f878d5cc3e00f54c709f3cb7dfe5af59c40cdaa3780f2c2fd51187483ee"
+  "source_hash": "55f7ce12977238d85e55d3d757b0c01df9eb7d63d93c9f8bc7be4f0645151816"
 }
